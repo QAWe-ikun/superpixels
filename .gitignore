@@ -1,0 +1,11 @@
+# 实验结果（图片文件较大）
+results/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS
+.DS_Store
+Thumbs.db
