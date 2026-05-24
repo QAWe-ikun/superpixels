@@ -1,6 +1,10 @@
 # 实验结果（图片文件较大）
 results/
 
+# 文档和报告（体积较大）
+docs/
+report/
+
 # Python
 __pycache__/
 *.py[cod]
